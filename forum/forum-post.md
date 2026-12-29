@@ -10,7 +10,7 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Both games** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip`
+**[Download both patches from MediaFire (ZIP)](https://www.mediafire.com/file/f6g3kyy5j7tosq6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip/file)** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip`
 
 Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
 
