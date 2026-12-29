@@ -76,7 +76,14 @@ If **F9** is unavailable in an older Part I installation, look for **More → En
 
 To revisit a scene, choose **More → Show all chapters for the next game** before pressing **Play**. The chapter menu stays unlocked for that launch only. Your saved progress stays intact.
 
-Both launchers include **Save recovery**. Keep several manual saves so you can go back to an earlier point if needed.
+## Known bugs and save recovery
+
+Kimimi reported several bugs in the original games. Here’s what we’ve tried so far.
+
+- **Part I** — [Casting spells could crash a battle](https://kimimithegameeatingshemonster.com/2026/05/11/war-of-genesis-iii-the-best-game-brought-down-by-the-worst-problems/), even on an enemy’s turn. We added checks to the sound and visual effects used by Fire Arrow, Fireball and Blizzard Storm. We haven’t confirmed that these changes prevent every reported crash.
+- **Part II** — [Loading a manual save or the autosave in slot 20 could crash the game](https://kimimithegameeatingshemonster.com/2026/05/11/war-of-genesis-iii-part-2-emails-of-doom/). We added automatic backups and **Save recovery** so you can try an earlier version. The underlying crash remains unresolved.
+
+**Rotate between several manual save slots.** If a save won’t load, open **Save recovery** in the launcher and try an older backup.
 
 ## Share the patches
 

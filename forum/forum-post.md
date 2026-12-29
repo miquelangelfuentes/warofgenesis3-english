@@ -41,7 +41,16 @@ Run the English installer and choose **Install English patch**.
 
 **Already using an earlier patch?** Back up your saves and close the game and launcher. Run the new installer, choose **Update English patch…** and select your existing English game folder.
 
-Both launchers include save recovery. If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. **F9** wins the current battle immediately if you press it on your turn.
+If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. **F9** wins the current battle immediately if you press it on your turn.
+
+## Known bugs and save recovery
+
+Kimimi reported several bugs in the original games. Here’s what we’ve tried so far.
+
+- **Part I** — [Casting spells could crash a battle](https://kimimithegameeatingshemonster.com/2026/05/11/war-of-genesis-iii-the-best-game-brought-down-by-the-worst-problems/), even on an enemy’s turn. We added checks to the sound and visual effects used by Fire Arrow, Fireball and Blizzard Storm. We haven’t confirmed that these changes prevent every reported crash.
+- **Part II** — [Loading a manual save or the autosave in slot 20 could crash the game](https://kimimithegameeatingshemonster.com/2026/05/11/war-of-genesis-iii-part-2-emails-of-doom/). We added automatic backups and **Save recovery** so you can try an earlier version. The underlying crash remains unresolved.
+
+**Rotate between several manual save slots.** If a save won’t load, open **Save recovery** in the launcher and try an older backup.
 
 ## Found a problem?
 
