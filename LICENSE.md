@@ -1,6 +1,6 @@
 # Licence notice
 
-Copyright © 2026 Miquel Angel Fuentes for the project's original contributions.
+Copyright © 2026 the project contributors.
 
 The licence depends on which material you want to reuse. A release installer contains several components with different terms.
 
@@ -10,11 +10,9 @@ The project's original installer, launcher and patch code for both games is lice
 
 ## Original documentation
 
-The original prose in this repository's README, setup instructions, gallery captions and release notes is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The [full legal terms](https://creativecommons.org/licenses/by/4.0/legalcode.en) apply.
+The original prose in the README, setup instructions, gallery captions and release notes is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The [full legal terms](https://creativecommons.org/licenses/by/4.0/legalcode.en) apply.
 
-When sharing or adapting this text, credit the author, link to the source and licence, and indicate any changes. For example, an adapted guide could include this credit.
-
-> Adapted from [The War of Genesis III English fan translations](https://github.com/miquelangelfuentes/warofgenesis3-english) by Miquel Angel Fuentes, © 2026, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Installation steps shortened.
+When sharing or adapting this text, credit *The War of Genesis III English fan translations*, retain the licence link and indicate any changes.
 
 ## Materials outside these grants
 

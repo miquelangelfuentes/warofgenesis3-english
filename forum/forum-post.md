@@ -1,6 +1,6 @@
 # The War of Genesis III Parts I & II | English fan patches for Windows
 
-![The War of Genesis III box art, Part I on the left and Part II on the right](https://raw.githubusercontent.com/miquelangelfuentes/warofgenesis3-english/main/forum/box-art.jpg)
+![The War of Genesis III box art, Part I on the left and Part II on the right](box-art.jpg)
 
 I’ve released English fan patches for both parts of Softmax’s Korean tactical RPG *The War of Genesis III*. They translate the story dialogue, battle text and menus, right down to the emails you get in Part II. You’ll still hear the original voices and music.
 
@@ -10,16 +10,12 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**[Download both English patches (ZIP, 18.9 MiB)](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip)** · [ZIP checksum](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip.sha256)
+**Both games** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip`
 
-Extract the ZIP and open `START HERE.txt`. I’ve included both installers, the setup guide, licence files, installer checksums and the screenshot collage. If you only want one patch, pick a link below.
+Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
 
-- **Part I · v0.9.8** — [GitHub download](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/G3P1-English-v0.9.8.exe) · [MediaFire mirror](https://www.mediafire.com/file/0308xru4i2kx1rh/G3P1-English-v0.9.8.exe/file)
-- **Part II · v0.9.6** — [GitHub download](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/G3P2-English-v0.9.6.exe) · [MediaFire mirror](https://www.mediafire.com/file/apf6kjasve0quk0/G3P2-English-v0.9.6.exe/file)
-
-I verified that the individual installers on MediaFire and GitHub match.
-
-[Setup guide](https://github.com/miquelangelfuentes/warofgenesis3-english#installing-either-game-on-windows) · [Installer checksums](https://github.com/miquelangelfuentes/warofgenesis3-english/blob/main/SHA256SUMS.txt)
+- **Part I · v0.9.8** — `G3P1-English-v0.9.8.exe`
+- **Part II · v0.9.6** — `G3P2-English-v0.9.6.exe`
 
 ## From Salisbury to the stars
 
@@ -33,13 +29,13 @@ The screenshots below give you a feel for the portraits by legendary Korean illu
 
 In Korea, [GameMeca reported sales of about 110,000 copies](https://www.gamemeca.com/view.php?gid=5341) for Part II alone. The game went on to win [the grand prize at the 2001 Korea Game Awards](https://www.inews24.com/view/52978).
 
-![English dialogue, battles and menus in both games](https://raw.githubusercontent.com/miquelangelfuentes/warofgenesis3-english/main/forum/collage.jpg)
+![English dialogue, battles and menus in both games](collage.jpg)
 
-[Part I screenshots](https://github.com/miquelangelfuentes/warofgenesis3-english/tree/main/screenshots/part-1) · [Part II screenshots](https://github.com/miquelangelfuentes/warofgenesis3-english/tree/main/screenshots/part-2) · [All 12 screenshots (ZIP)](https://raw.githubusercontent.com/miquelangelfuentes/warofgenesis3-english/main/forum/screenshots.zip)
+[All 12 screenshots (ZIP)](screenshots.zip)
 
 ## Installing or updating
 
-**First time playing in English?** Put all four disc images, including Disc 0, and the matching Korean update in one folder. The [setup guide](https://github.com/miquelangelfuentes/warofgenesis3-english#installing-either-game-on-windows) lists the filenames and links to both updates. For music, use BIN/CUE images with audio tracks for Part I and the original ISOs for Part II.
+**First time playing in English?** Put all four disc images, including Disc 0, and the matching Korean update in one folder. Use [1.04a for Part I](https://archive.org/download/pc-the-war-of-genesis-iii-korea/Disc%20Images/PATCHES/G3104a.exe) or [1.005 for Part II](https://archive.org/download/pc-the-war-of-genesis-iii-part-2-first-print-edition-korea/Disc%20Images/PATCHES/G3P21005.exe). For music, use BIN/CUE images with audio tracks for Part I and the original ISOs for Part II.
 
 Run the English installer and choose **Install English patch**.
 
@@ -51,6 +47,6 @@ Both launchers include save recovery. If you want to revisit a scene, choose **S
 
 These are unofficial, AI-assisted translations. Full campaign testing is incomplete. Some graphics and labels may still be in Korean.
 
-Press **F12** to take a screenshot, then [send a report](https://github.com/miquelangelfuentes/warofgenesis3-english/issues) with the screenshot, game version, chapter and what happened. Please mark story spoilers.
+Press **F12** to take a screenshot, then report the issue with the screenshot, game version, chapter and what happened. Please mark story spoilers.
 
 Thanks for helping test both games!
