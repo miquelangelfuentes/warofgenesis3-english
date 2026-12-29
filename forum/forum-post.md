@@ -6,8 +6,8 @@ If you’ve ever wanted to play both halves of Softmax’s Korean tactical RPG i
 
 **[Download the English patches and read the setup guide](https://github.com/miquelangelfuentes/warofgenesis3-english)**
 
-- **Part I · v0.9.7** — Shivan Scimitar, Crimson Crusade and Apocalypse. Download `G3P1-English-v0.9.7.exe`.
-- **Part II · v0.9.5** — Sword of the Soul and The Möbius Universe. Download `G3P2-English-v0.9.5.exe`.
+- **Part I · v0.9.8** — Shivan Scimitar, Crimson Crusade and Apocalypse. Download `G3P1-English-v0.9.8.exe`.
+- **Part II · v0.9.6** — Sword of the Soul and The Möbius Universe. Download `G3P2-English-v0.9.6.exe`.
 
 The patches translate story dialogue, battle text and menus, including the in-game mail in Part II. Both keep the original voices and music.
 
