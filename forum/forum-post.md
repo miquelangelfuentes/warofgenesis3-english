@@ -1,5 +1,7 @@
 # The War of Genesis III Parts I & II — English fan patches for Windows
 
+![The War of Genesis III box art, Part I on the left and Part II on the right](https://raw.githubusercontent.com/miquelangelfuentes/warofgenesis3-english/main/forum/box-art.png)
+
 In Part I, Viola wonders whether her handful of soldiers can take Salisbury. In Part II, you’re plotting a course between planets and checking your inbox. How does one story get from a castle siege to a star map? That’s a good reason to start with Part I.
 
 I’ve put English fan patches for both halves of **Softmax’s Korean tactical RPG duology** in one place. Each game installs independently. If you’re here for the story, play them in order.
