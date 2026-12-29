@@ -53,11 +53,24 @@ The links above point to third-party Internet Archive copies. These hashes ident
 
 If an older Part II installation needs the original artwork, put `G3P2_DISC00.iso` beside the installer and retry.
 
-### Playing either game
+## Keyboard shortcuts
 
-Choose **More → Show all chapters for the next game** before pressing **Play**. The option lasts for one launch and leaves saved progress alone.
+Use these keys while the game window is active. You can also find them in the launcher under **More → Game shortcuts**.
 
-Both launchers offer save recovery, file and music checks, screenshots, shortcut help and update links. Use **Esc** to skip supported scenes, **F9** for battle assistance when enabled and **F12** for screenshots. Keep rotating manual saves.
+| Key | Game | What it does |
+| --- | --- | --- |
+| **F12** | Both | Take a screenshot. Choose **More → Open screenshots** in the launcher to find the PNG and its matching JSON report. |
+| **F9** | Both | Win the current battle immediately. Press it on your turn when you can issue commands. This optional assist ends the battle, so save first. |
+| **Esc** | Both | Skip a supported scene or video. If the game is waiting for a choice, select an answer to continue. |
+| **F8** | Part II | Open the extra message reader. You can also choose **Extra messages** in the launcher. |
+
+If **F9** is unavailable in an older Part I installation, look for **More → Enable F9 battle assist…**.
+
+### Chapter selection and saves
+
+To revisit a scene, choose **More → Show all chapters for the next game** before pressing **Play**. The chapter menu stays unlocked for that launch only. Your saved progress stays intact.
+
+Both launchers include **Save recovery**. Keep several manual saves so you can go back to an earlier point if needed.
 
 ## Share the patches
 
