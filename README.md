@@ -5,10 +5,10 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 | Game | Windows patch |
 | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.5](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.2/G3Portable-English.exe) |
-| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.2](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.2/G3P2-English-v0.9.2.exe) |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.6](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6/G3Portable-English.exe) |
+| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.2](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6/G3P2-English-v0.9.2.exe) |
 
-[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.2)
+[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.6)
 
 ## Getting started
 
@@ -31,7 +31,7 @@ Both launchers offer save recovery, file and music checks, screenshots, shortcut
 
 ## Playtesting
 
-These are unofficial, AI-assisted translations. Full campaign testing is incomplete. Some graphics and labels may still contain Korean. Part II has 18 supplementary messages under **F8** with no confirmed story trigger. Part I retains the v0.9.4 translation. Some Rebellion dialogue and character labels may still need corrections.
+These are unofficial, AI-assisted translations. Full campaign testing is incomplete. Some graphics and labels may still contain Korean. Part II has 18 supplementary messages under **F8** with no confirmed story trigger. Part I v0.9.6 includes the Rebellion dialogue, pagination, Vermont map label and Rocksley and Knight battle name fixes.
 
 [Report a problem](https://github.com/miquelangelfuentes/warofgenesis3-english/issues) with the game, version, chapter, steps and an F12 screenshot. Review diagnostic files for personal information before sharing.
 
