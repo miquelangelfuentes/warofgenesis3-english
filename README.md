@@ -5,10 +5,10 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 | Game | Windows patch |
 | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.7](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.7-0.9.5/G3Portable-English.exe) |
-| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.5](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.7-0.9.5/G3P2-English-v0.9.5.exe) |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.7](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.7-part2-v0.9.5/G3P1-English-v0.9.7.exe) |
+| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.5](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.7-part2-v0.9.5/G3P2-English-v0.9.5.exe) |
 
-[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.7-0.9.5)
+[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/part1-v0.9.7-part2-v0.9.5)
 
 ## Screenshots
 
@@ -56,6 +56,10 @@ If an older Part II installation needs the original artwork, put `G3P2_DISC00.is
 Choose **More → Show all chapters for the next game** before pressing **Play**. The option lasts for one launch and leaves saved progress alone.
 
 Both launchers offer save recovery, file and music checks, screenshots, shortcut help and update links. Use **Esc** to skip supported scenes, **F9** for battle assistance when enabled and **F12** for screenshots. Keep rotating manual saves.
+
+## Share the patches
+
+[Forum post (Markdown)](forum/forum-post.md) · [Collage](forum/collage.png) · [Download all 12 screenshots (ZIP)](https://raw.githubusercontent.com/miquelangelfuentes/warofgenesis3-english/main/forum/screenshots.zip)
 
 ## Support
 
