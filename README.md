@@ -12,6 +12,12 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 **Part II v0.9.3** restores the original title screen in both variants. The duplicate black caption under the English logo is gone. The English episode titles are unchanged.
 
+## Screenshots
+
+[Part I gallery](screenshots/part-1/) · [Part II gallery](screenshots/part-2/) · [Full-resolution collage](screenshots/collage.png)
+
+[![Twelve screenshots from The War of Genesis III, with Part I in the top two rows and Part II in the bottom two rows](screenshots/collage.png)](screenshots/collage.png)
+
 ## Installing either game on Windows
 
 For a fresh installation from disc images, **both parts need the same three things**. Use your own four Korean discs (including Disc 0), the matching Korean update below and the English installer for that part. Each game is independent. You can install either one without the other.
