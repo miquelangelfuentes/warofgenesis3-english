@@ -10,11 +10,34 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 [Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.6)
 
-## Getting started
+## Installing either game on Windows
 
-**Part I** — Open `G3Portable-English.exe`, choose your Korean installation or the folder containing all four disc images, and select **Install English patch**. Setup creates a separate English copy. Supply the official 1.04a update if prompted. Use **More** for CD music setup and checks.
+For a fresh installation from disc images, **both parts need the same three things**. Use your own four Korean discs (including Disc 0), the matching Korean update below and the English installer for that part. Each game is independent. You can install either one without the other.
 
-**Part II** — Put `G3P2_DISC00.iso`, `G3P2_DISC01.iso`, `G3P2_DISC02.iso`, `G3P2_DISC03.iso` and `G3P21005.exe` together. Run the English installer from outside the game folder, choose the source folder and a writable destination, then select **Install English game**. Open `G3P2Portable.exe` to play. Music installs automatically.
+| Game | Four disc images | Required Korean update |
+| --- | --- | --- |
+| Part I | `GENESIS3_0.iso` through `GENESIS3_3.iso` or the matching BIN/CUE sets | [1.04a · G3104a.exe](https://archive.org/download/pc-the-war-of-genesis-iii-korea/Disc%20Images/PATCHES/G3104a.exe) |
+| Part II | `G3P2_DISC00.iso` through `G3P2_DISC03.iso` | [1.005 · G3P21005.exe](https://archive.org/download/pc-the-war-of-genesis-iii-part-2-first-print-edition-korea/Disc%20Images/PATCHES/G3P21005.exe) |
+
+1. Put the four images and matching Korean update in one folder per game. Keep their filenames as shown. Leave the Korean update unopened. The English installer reads it for you.
+2. Run the matching English installer from outside the game folder. Choose the folder you prepared and a separate writable destination. If prompted, select the Korean update.
+3. Choose **Install English patch** for Part I or **Install English game** for Part II. Keep the original files for future repairs.
+
+**Music** — For Part I, use BIN/CUE sets with the audio tracks for CD music. ISO files alone lack those tracks. Open **More → Set up CD music** for help. Part II installs music automatically.
+
+**Already have a Korean installation?** Part I also accepts a clean installed copy. If it already has 1.04a, you can skip the separate Korean update. Part II requires the four ISO files and update listed above.
+
+<details>
+<summary>Check the Korean update downloads (SHA-256)</summary>
+
+The links above point to third-party Internet Archive copies. These hashes identify the files checked for this guide.
+
+```text
+38a086e3c55087faae41c46e926b674277e81adfe58ba2fbe981819bccf40628  G3104a.exe
+0025f08dbafa4fc0196579ede6ac9a8787937b6051338ba7a9530496a21e3a65  G3P21005.exe
+```
+
+</details>
 
 ### Updating an English installation
 
