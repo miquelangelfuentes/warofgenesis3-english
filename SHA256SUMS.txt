@@ -1,2 +1,2 @@
-4b26adc30fb9a138d96bf2ef98cdfb411a4143fe4fac484a51d3d21f345f0320  G3P2-English-v0.9.2.exe
+db5425d2389a14e9e443a61958125cd1bc0636925aac5e4eced93d28fbe61ccd  G3P2-English-v0.9.3.exe
 2dfa31856913a5bf4cb15fcbe00322ffa73f09a6db23dd0c0b773e1e11e77845  G3Portable-English.exe

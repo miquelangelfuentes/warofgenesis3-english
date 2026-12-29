@@ -5,10 +5,12 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 | Game | Windows patch |
 | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.6](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6/G3Portable-English.exe) |
-| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.2](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6/G3P2-English-v0.9.2.exe) |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.6](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6-0.9.3/G3Portable-English.exe) |
+| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.3](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6-0.9.3/G3P2-English-v0.9.3.exe) |
 
-[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.6)
+[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.6-0.9.3)
+
+**Part II v0.9.3** restores the original title screen in both variants. The duplicate black caption under the English logo is gone. The English episode titles are unchanged.
 
 ## Installing either game on Windows
 
@@ -44,7 +46,7 @@ The links above point to third-party Internet Archive copies. These hashes ident
 Close the game and launcher first. Keep a separate copy of your saves.
 
 - **Part I** — Run the new `G3Portable-English.exe`, select your existing English folder and choose **More → Update English patch**. Keep using the new installer to launch the game.
-- **Part II** — Put your original `G3P2_DISC00.iso` or unmodified Korean `bgr.pak` beside the new installer, outside the game folder. This restores the original artwork behind the episode titles. Choose **Update existing game…** and select the folder containing `G3P2Portable.exe`.
+- **Part II** — Put your original `G3P2_DISC00.iso` or unmodified Korean `bgr.pak` beside the new installer, outside the game folder. The installer reads the original artwork from that file. Choose **Update existing game…** and select the folder containing `G3P2Portable.exe`.
 
 ### Playing either game
 
