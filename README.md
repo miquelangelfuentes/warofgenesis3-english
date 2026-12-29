@@ -63,5 +63,9 @@ These are unofficial, AI-assisted translations. Full campaign testing is incompl
 
 [Report a problem](https://github.com/miquelangelfuentes/warofgenesis3-english/issues) with the game, version, chapter, steps and an F12 screenshot. Review diagnostic files for personal information before sharing.
 
-Game artwork and original audio belong to their respective owners. This repository distributes the fan patches and documentation only.
+## Licence
+
+The project's original installer, launcher and patch code uses [MIT-0](LICENSES/MIT-0.txt). Original documentation written for this repository uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Game content, translated game text, screenshots, the collage and third-party components are outside these grants. See the [licence notice](LICENSE.md) for details and an attribution example.
 
