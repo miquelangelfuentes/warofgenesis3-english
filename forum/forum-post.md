@@ -2,6 +2,8 @@
 
 If you’ve ever wanted to play both halves of Softmax’s Korean tactical RPG in English, I’ve put the two patches together on one page. You can play either game independently.
 
+**Neither game requires changing the Windows system locale or installing Locale Emulator.** Just start the game through its English launcher. It handles Korean text automatically.
+
 **[Download the English patches and read the setup guide](https://github.com/miquelangelfuentes/warofgenesis3-english)**
 
 - **Part I · v0.9.7** — Shivan Scimitar, Crimson Crusade and Apocalypse. Download `G3P1-English-v0.9.7.exe`.

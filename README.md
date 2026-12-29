@@ -3,6 +3,8 @@
 
 Two Korean PC games, two Windows installers. Each patch keeps the original audio. You need your own game files or discs. Back up your saves before installing or updating.
 
+**Neither game requires changing the Windows system locale or installing Locale Emulator.** Both English launchers handle Korean text automatically, without affecting other applications.
+
 | Game | Windows patch |
 | --- | --- |
 | Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.7](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.7-part2-v0.9.5/G3P1-English-v0.9.7.exe) |
