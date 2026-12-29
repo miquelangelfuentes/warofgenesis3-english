@@ -5,12 +5,12 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 | Game | Windows patch |
 | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.6](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6-0.9.3/G3Portable-English.exe) |
-| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.3](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6-0.9.3/G3P2-English-v0.9.3.exe) |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.6](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6-0.9.4/G3Portable-English.exe) |
+| Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.4](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/english-0.9.6-0.9.4/G3P2-English-v0.9.4.exe) |
 
-[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.6-0.9.3)
+[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/english-0.9.6-0.9.4)
 
-**Part II v0.9.3** restores the original title screen in both variants. The duplicate black caption under the English logo is gone. The English episode titles are unchanged.
+**Part II v0.9.4** uses the same installation button as Part I and retains the original title screen in both variants. The duplicate black caption under the English logo is gone. The English episode titles are unchanged.
 
 ## Screenshots
 
@@ -29,7 +29,7 @@ For a fresh installation from disc images, **both parts need the same three thin
 
 1. Put the four images and matching Korean update in one folder per game. Keep their filenames as shown. Leave the Korean update unopened. The English installer reads it for you.
 2. Run the matching English installer from outside the game folder. Choose the folder you prepared and a separate writable destination. If prompted, select the Korean update.
-3. Choose **Install English patch** for Part I or **Install English game** for Part II. Keep the original files for future repairs.
+3. Choose **Install English patch**. Keep the original files for future repairs.
 
 **Music** — For Part I, use BIN/CUE sets with the audio tracks for CD music. ISO files alone lack those tracks. Open **More → Set up CD music** for help. Part II installs music automatically.
 
