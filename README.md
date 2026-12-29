@@ -5,12 +5,18 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 **Neither game requires changing the Windows system locale or installing Locale Emulator.** Both English launchers handle Korean text automatically, without affecting other applications.
 
+**[Download both English patches (ZIP, 18.9 MiB)](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip)** · [ZIP checksum](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip.sha256)
+
+Extract the ZIP and open `START HERE.txt`. It includes both installers, the setup guide, licence files, installer checksums and a full-resolution screenshot collage. You’ll need your own games and the [Korean updates](#installing-either-game-on-windows).
+
+### Individual installers
+
 | Game | Windows patch |
 | --- | --- |
 | Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | [Download v0.9.8](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/G3P1-English-v0.9.8.exe) |
 | Part II · Sword of the Soul & The Möbius Universe | [Download v0.9.6](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/G3P2-English-v0.9.6.exe) |
 
-[Verify your downloads](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/part1-v0.9.8-part2-v0.9.6)
+[Installer checksums](SHA256SUMS.txt) · [Release notes](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/tag/part1-v0.9.8-part2-v0.9.6)
 
 ## Screenshots
 

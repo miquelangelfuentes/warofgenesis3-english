@@ -10,10 +10,14 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
+**[Download both English patches (ZIP, 18.9 MiB)](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip)** · [ZIP checksum](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip.sha256)
+
+Extract the ZIP and open `START HERE.txt`. I’ve included both installers, the setup guide, licence files, installer checksums and the screenshot collage. If you only want one patch, pick a link below.
+
 - **Part I · v0.9.8** — [GitHub download](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/G3P1-English-v0.9.8.exe) · [MediaFire mirror](https://www.mediafire.com/file/0308xru4i2kx1rh/G3P1-English-v0.9.8.exe/file)
 - **Part II · v0.9.6** — [GitHub download](https://github.com/miquelangelfuentes/warofgenesis3-english/releases/download/part1-v0.9.8-part2-v0.9.6/G3P2-English-v0.9.6.exe) · [MediaFire mirror](https://www.mediafire.com/file/apf6kjasve0quk0/G3P2-English-v0.9.6.exe/file)
 
-I verified that the MediaFire and GitHub files match. Pick either link for each game.
+I verified that the individual installers on MediaFire and GitHub match.
 
 [Setup guide](https://github.com/miquelangelfuentes/warofgenesis3-english#installing-either-game-on-windows) · [Installer checksums](https://github.com/miquelangelfuentes/warofgenesis3-english/blob/main/SHA256SUMS.txt)
 
