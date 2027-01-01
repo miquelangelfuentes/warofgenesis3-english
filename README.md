@@ -12,13 +12,17 @@ The **Releases** section offers a ZIP with both patches and two individual Windo
 | Game | Windows installer |
 | --- | --- |
 | Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.9.exe` |
-| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.8.exe` |
+| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.9.exe` |
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.8.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.9.zip`
 
-**Part I v0.9.9** includes the opening movie fix by default. It also reduces CPU use while the game waits between frames. If you already have Part I, choose **Update English patch** in the new installer. You can keep your existing Part II installation.
+**Part II v0.9.9** reduces CPU use between frames and fixes a progression problem when using F9 in Core Hunter training. The game now plays the scripted ending of a supported battle, including dialogue and the transition to the next encounter. If an earlier patch left you stuck, load a save from before the skipped battle and play it again with this version.
 
-**Part II v0.9.8 reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
+**Part I v0.9.9** is unchanged. It includes the opening movie fix and reduces CPU use between frames. If you already have this version of Part I, you only need the new Part II installer.
+
+Part II still reads four ISO files or four matching BIN/CUE pairs directly. It includes the fix for the `bgr/0028.bgr` installation error.
+
+The default **Lower CPU use** setting lets the game rest briefly between frames. On one PC, the player reported smoother audio and quieter fans during training. If you notice timing problems, choose **More → Performance → All processors** and restart the game. Existing custom settings are preserved.
 
 If you downloaded the ZIP, extract it and open `START HERE.txt`. It includes both installers, the setup guide, licence files, [installer checksums](SHA256SUMS.txt) and a screenshot collage. The original games and Korean updates are separate.
 
@@ -72,7 +76,7 @@ Use these keys while the game window is active. You can also find them in the la
 | Key | Game | What it does |
 | --- | --- | --- |
 | **F12** | Both | Take a screenshot. Choose **More → Open screenshots** in the launcher to find the PNG and its matching JSON report. |
-| **F9** | Both | Win the current battle immediately. Press it on your turn when you can issue commands. This optional assist ends the battle, so save first. |
+| **F9** | Both | Save first, then press once at the command menu on your turn. In Part II, unsupported objectives require normal play. Skipped kills give no kill EXP or drops. |
 | **Esc** | Both | Skip a supported scene or video. If the game is waiting for a choice, select an answer to continue. |
 | **F8** | Part II | Open the extra message reader. You can also choose **Extra messages** in the launcher. |
 

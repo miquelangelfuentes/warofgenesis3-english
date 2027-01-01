@@ -10,16 +10,20 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.8.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.9.zip`
 
-**Part I v0.9.9** includes the opening movie fix by default. It also reduces CPU use while the game waits between frames. If you already have Part I, choose **Update English patch** in the new installer. You can keep your existing Part II installation.
+**Part II v0.9.9** reduces CPU use between frames and fixes a progression problem when using F9 in Core Hunter training. The game now plays the scripted ending of a supported battle, including dialogue and the transition to the next encounter. If an earlier patch left you stuck, load a save from before the skipped battle and play it again with this version.
 
-**Part II v0.9.8 reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
+**Part I v0.9.9** is unchanged. It includes the opening movie fix and reduces CPU use between frames. If you already have this version of Part I, you only need the new Part II installer.
+
+Part II still reads four ISO files or four matching BIN/CUE pairs directly. It includes the fix for the `bgr/0028.bgr` installation error.
+
+The default **Lower CPU use** setting lets the game rest briefly between frames. On one PC, the player reported smoother audio and quieter fans during training. If you notice timing problems, choose **More → Performance → All processors** and restart the game. Existing custom settings are preserved.
 
 Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
 
 - **Part I · v0.9.9** — `G3P1-English-v0.9.9.exe`
-- **Part II · v0.9.8** — `G3P2-English-v0.9.8.exe`
+- **Part II · v0.9.9** — `G3P2-English-v0.9.9.exe`
 
 ## From Salisbury to the stars
 
@@ -47,7 +51,7 @@ Run the English installer and choose **Install English patch**.
 
 **Already using an earlier patch?** Back up your saves and close the game and launcher. Run the new installer, choose **Update English patch…** and select your existing English game folder.
 
-If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. **F9** wins the current battle immediately if you press it on your turn.
+If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. Save before using **F9**. Press it once at the command menu on your turn. In Part II, some objectives require normal play, and you won’t earn EXP or drops for enemies you skip.
 
 ## Part I performance and troubleshooting
 
