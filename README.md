@@ -12,9 +12,11 @@ The **Releases** section offers a ZIP with both patches and two individual Windo
 | Game | Windows installer |
 | --- | --- |
 | Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.8.exe` |
-| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.6.exe` |
+| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.7.exe` |
 
-**[Download both patches from MediaFire (ZIP)](https://www.mediafire.com/file/f6g3kyy5j7tosq6/War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip/file)** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.6.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.7.zip`
+
+**Part II installation fix.** If setup stopped at “Graphics rendering differs on this PC” (for example, `bgr/0028.bgr`), use v0.9.7 and choose a new folder name that doesn’t exist yet. Keep your original discs, update and saves. If the game already works, this update is optional.
 
 If you downloaded the ZIP, extract it and open `START HERE.txt`. It includes both installers, the setup guide, licence files, [installer checksums](SHA256SUMS.txt) and a screenshot collage. The original games and Korean updates are separate.
 
