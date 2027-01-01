@@ -12,11 +12,11 @@ The **Releases** section offers a ZIP with both patches and two individual Windo
 | Game | Windows installer |
 | --- | --- |
 | Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.8.exe` |
-| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.7.exe` |
+| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.8.exe` |
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.7.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.8.zip`
 
-**Part II installation fix.** If setup stopped at “Graphics rendering differs on this PC” (for example, `bgr/0028.bgr`), use v0.9.7 and choose a new folder name that doesn’t exist yet. Keep your original discs, update and saves. If the game already works, this update is optional.
+**Part II now reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
 
 If you downloaded the ZIP, extract it and open `START HERE.txt`. It includes both installers, the setup guide, licence files, [installer checksums](SHA256SUMS.txt) and a screenshot collage. The original games and Korean updates are separate.
 
@@ -33,13 +33,15 @@ For a fresh installation from disc images, **both parts need the same three thin
 | Game | Four disc images | Required Korean update |
 | --- | --- | --- |
 | Part I | `GENESIS3_0.iso` through `GENESIS3_3.iso` or the matching BIN/CUE sets | [1.04a · G3104a.exe](https://archive.org/download/pc-the-war-of-genesis-iii-korea/Disc%20Images/PATCHES/G3104a.exe) |
-| Part II | `G3P2_DISC00.iso` through `G3P2_DISC03.iso` | [1.005 · G3P21005.exe](https://archive.org/download/pc-the-war-of-genesis-iii-part-2-first-print-edition-korea/Disc%20Images/PATCHES/G3P21005.exe) |
+| Part II | `G3P2_DISC00.iso` through `G3P2_DISC03.iso` or the matching BIN/CUE sets | [1.005 · G3P21005.exe](https://archive.org/download/pc-the-war-of-genesis-iii-part-2-first-print-edition-korea/Disc%20Images/PATCHES/G3P21005.exe) |
+
+For **Part II**, put either four ISO files or four matching BIN/CUE pairs in the same folder as `G3P21005.exe`. For example, Disc 00 needs both `G3P2_DISC00.BIN` and `G3P2_DISC00.CUE`. Repeat for 01, 02 and 03. Each CUE must describe one `MODE2/2352` track starting at `00:00:00`. If both formats are present for a disc, the installer uses its ISO.
 
 1. Put the four images and matching Korean update in one folder per game. Keep their filenames as shown. Leave the Korean update unopened. The English installer reads it for you.
 2. Run the matching English installer from outside the game folder. Choose the folder you prepared and a separate writable destination. If prompted, select the Korean update.
 3. Choose **Install English patch**. Keep the original files for future repairs.
 
-**Music installs automatically** when the disc images include audio. For Part I, use BIN/CUE sets with audio tracks. Part II includes its music in the ISOs. To check or restore music in either game, choose **More → Check game files and music** or **More → Set up music…**.
+**Music installs automatically** when the disc images include audio. For Part I, use BIN/CUE sets with audio tracks. Part II installs music from either supported disc format. To check or restore music in either game, choose **More → Check game files and music** or **More → Set up music…**.
 
 <details>
 <summary>Check the Korean update downloads (SHA-256)</summary>
@@ -59,7 +61,7 @@ The links above point to third-party Internet Archive copies. These hashes ident
 2. Run the latest English installer for your game from outside the game folder.
 3. Choose **Update English patch…**, select your existing English game folder and confirm.
 
-If an older Part II installation needs the original artwork, put `G3P2_DISC00.iso` beside the installer and retry.
+If an older Part II installation needs the original artwork, put `G3P2_DISC00.iso` or the Disc 00 BIN/CUE pair beside the installer and retry.
 
 ## Keyboard shortcuts
 
@@ -77,6 +79,12 @@ If **F9** is unavailable in an older Part I installation, look for **More → En
 ### Chapter selection and saves
 
 To revisit a scene, choose **More → Show all chapters for the next game** before pressing **Play**. The chapter menu stays unlocked for that launch only. Your saved progress stays intact.
+
+### Optional Part I opening movie test
+
+If the opening movie stutters, try the [Part I opening test ZIP](optional/Part-I-opening-test.zip). It’s a separate download. The opening played smoothly on one test PC with this setting, but the fans still sped up.
+
+Close Part I, back up any existing `DDrawCompat-G3Portable.ini` and copy the supplied INI beside `G3Portable.exe`. Leave `DDrawCompat.ini` and `ddraw.dll` alone. This allows Windows to schedule the game on all logical processors for the whole session. To undo the test, close the game, remove the test INI and restore your previous copy if you had one.
 
 ## Known bugs and save recovery
 

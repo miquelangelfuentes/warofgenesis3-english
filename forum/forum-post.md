@@ -10,14 +10,14 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.7.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.8.zip`
 
-**Part II installation fix.** If setup stopped at “Graphics rendering differs on this PC” (for example, `bgr/0028.bgr`), use v0.9.7 and choose a new folder name that doesn’t exist yet. Keep your original discs, update and saves. If the game already works, this update is optional.
+**Part II now reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
 
 Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
 
 - **Part I · v0.9.8** — `G3P1-English-v0.9.8.exe`
-- **Part II · v0.9.7** — `G3P2-English-v0.9.7.exe`
+- **Part II · v0.9.8** — `G3P2-English-v0.9.8.exe`
 
 ## From Salisbury to the stars
 
@@ -37,13 +37,21 @@ In Korea, [GameMeca reported sales of about 110,000 copies](https://www.gamemeca
 
 ## Installing or updating
 
-**First time playing in English?** Put all four disc images, including Disc 0, and the matching Korean update in one folder. Use [1.04a for Part I](https://archive.org/download/pc-the-war-of-genesis-iii-korea/Disc%20Images/PATCHES/G3104a.exe) or [1.005 for Part II](https://archive.org/download/pc-the-war-of-genesis-iii-part-2-first-print-edition-korea/Disc%20Images/PATCHES/G3P21005.exe). For music, use BIN/CUE images with audio tracks for Part I and the original ISOs for Part II.
+**First time playing in English?** Put all four disc images, including Disc 0, and the matching Korean update in one folder. Use [1.04a for Part I](https://archive.org/download/pc-the-war-of-genesis-iii-korea/Disc%20Images/PATCHES/G3104a.exe) or [1.005 for Part II](https://archive.org/download/pc-the-war-of-genesis-iii-part-2-first-print-edition-korea/Disc%20Images/PATCHES/G3P21005.exe). For Part I, use BIN/CUE images with audio tracks for CD music. Part II installs music from either format.
+
+For **Part II**, put either four ISO files or four matching BIN/CUE pairs in the same folder as `G3P21005.exe`. For example, Disc 00 needs both `G3P2_DISC00.BIN` and `G3P2_DISC00.CUE`. Repeat for 01, 02 and 03. Each CUE must describe one `MODE2/2352` track starting at `00:00:00`. If both formats are present for a disc, the installer uses its ISO.
 
 Run the English installer and choose **Install English patch**.
 
 **Already using an earlier patch?** Back up your saves and close the game and launcher. Run the new installer, choose **Update English patch…** and select your existing English game folder.
 
 If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. **F9** wins the current battle immediately if you press it on your turn.
+
+## Optional Part I opening movie test
+
+If the opening movie stutters, try the [Part I opening test ZIP](../optional/Part-I-opening-test.zip). It’s a separate download. The opening played smoothly on one test PC with this setting, but the fans still sped up.
+
+Close Part I, back up any existing `DDrawCompat-G3Portable.ini` and copy the supplied INI beside `G3Portable.exe`. Leave `DDrawCompat.ini` and `ddraw.dll` alone. This allows Windows to schedule the game on all logical processors for the whole session. To undo the test, close the game, remove the test INI and restore your previous copy if you had one.
 
 ## Known bugs and save recovery
 
