@@ -10,13 +10,15 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.8.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.8.zip`
 
-**Part II now reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
+**Part I v0.9.9** includes the opening movie fix by default. It also reduces CPU use while the game waits between frames. If you already have Part I, choose **Update English patch** in the new installer. You can keep your existing Part II installation.
+
+**Part II v0.9.8 reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
 
 Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
 
-- **Part I · v0.9.8** — `G3P1-English-v0.9.8.exe`
+- **Part I · v0.9.9** — `G3P1-English-v0.9.9.exe`
 - **Part II · v0.9.8** — `G3P2-English-v0.9.8.exe`
 
 ## From Salisbury to the stars
@@ -47,11 +49,13 @@ Run the English installer and choose **Install English patch**.
 
 If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. **F9** wins the current battle immediately if you press it on your turn.
 
-## Optional Part I opening movie test
+## Part I performance and troubleshooting
 
-If the opening movie stutters, try the [Part I opening test ZIP](../optional/Part-I-opening-test.zip). It’s a separate download. The opening played smoothly on one test PC with this setting, but the fans still sped up.
+Part I now lets Windows schedule the game across available processors. When the game checks the clock twice in the same millisecond while waiting for a frame, the launcher gives the CPU a brief rest. The game still sets its own frame deadlines.
 
-Close Part I, back up any existing `DDrawCompat-G3Portable.ini` and copy the supplied INI beside `G3Portable.exe`. Leave `DDrawCompat.ini` and `ddraw.dll` alone. This allows Windows to schedule the game on all logical processors for the whole session. To undo the test, close the game, remove the test INI and restore your previous copy if you had one.
+On one test PC, the opening played smoothly and the fans were quieter. Battles and normal gameplay also worked. The improvement may vary by PC. You no longer need the separate Part I opening test.
+
+If the new timing causes a problem, close the game, create an empty file named `LegacyTiming.txt` beside `G3Portable.exe` and relaunch. Delete that file to re-enable the brief waits. This switch leaves processor scheduling unchanged.
 
 ## Known bugs and save recovery
 

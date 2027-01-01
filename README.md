@@ -11,12 +11,14 @@ The **Releases** section offers a ZIP with both patches and two individual Windo
 
 | Game | Windows installer |
 | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.8.exe` |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.9.exe` |
 | Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.8.exe` |
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.8-II-0.9.8.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.8.zip`
 
-**Part II now reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
+**Part I v0.9.9** includes the opening movie fix by default. It also reduces CPU use while the game waits between frames. If you already have Part I, choose **Update English patch** in the new installer. You can keep your existing Part II installation.
+
+**Part II v0.9.8 reads BIN/CUE pairs directly.** If the installer asked for `G3P2_DISC00.iso` and you have BIN/CUE files, use v0.9.8. Keep the original filenames. There’s no need to convert or rename the discs. This version also includes the fix for the `bgr/0028.bgr` graphics error.
 
 If you downloaded the ZIP, extract it and open `START HERE.txt`. It includes both installers, the setup guide, licence files, [installer checksums](SHA256SUMS.txt) and a screenshot collage. The original games and Korean updates are separate.
 
@@ -80,11 +82,13 @@ If **F9** is unavailable in an older Part I installation, look for **More → En
 
 To revisit a scene, choose **More → Show all chapters for the next game** before pressing **Play**. The chapter menu stays unlocked for that launch only. Your saved progress stays intact.
 
-### Optional Part I opening movie test
+### Part I performance and troubleshooting
 
-If the opening movie stutters, try the [Part I opening test ZIP](optional/Part-I-opening-test.zip). It’s a separate download. The opening played smoothly on one test PC with this setting, but the fans still sped up.
+Part I now lets Windows schedule the game across available processors. When the game checks the clock twice in the same millisecond while waiting for a frame, the launcher gives the CPU a brief rest. The game still sets its own frame deadlines.
 
-Close Part I, back up any existing `DDrawCompat-G3Portable.ini` and copy the supplied INI beside `G3Portable.exe`. Leave `DDrawCompat.ini` and `ddraw.dll` alone. This allows Windows to schedule the game on all logical processors for the whole session. To undo the test, close the game, remove the test INI and restore your previous copy if you had one.
+On one test PC, the opening played smoothly and the fans were quieter. Battles and normal gameplay also worked. The improvement may vary by PC. You no longer need the separate Part I opening test.
+
+If the new timing causes a problem, close the game, create an empty file named `LegacyTiming.txt` beside `G3Portable.exe` and relaunch. Delete that file to re-enable the brief waits. This switch leaves processor scheduling unchanged.
 
 ## Known bugs and save recovery
 
