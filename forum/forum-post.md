@@ -10,11 +10,11 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.9.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.9.zip`
 
-**Part II v0.9.9** reduces CPU use between frames and fixes a progression problem when using F9 in Core Hunter training. The game now plays the scripted ending of a supported battle, including dialogue and the transition to the next encounter. If an earlier patch left you stuck, load a save from before the skipped battle and play it again with this version.
+**Part I v0.9.10** separates seven pairs of overlapping chapters and restores the English subtitle for **Shadowless Tomb** in Crimson Crusade. F9 now checks for unfinished story events and special objectives before allowing a battle skip. The opening movie and CPU fixes are included.
 
-**Part I v0.9.9** is unchanged. It includes the opening movie fix and reduces CPU use between frames. If you already have this version of Part I, you only need the new Part II installer.
+**Part II v0.9.9** is unchanged. If you already have it, you only need the new Part I installer. If an older Part II patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with v0.9.9.
 
 Part II still reads four ISO files or four matching BIN/CUE pairs directly. It includes the fix for the `bgr/0028.bgr` installation error.
 
@@ -22,7 +22,7 @@ The default **Lower CPU use** setting lets the game rest briefly between frames.
 
 Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
 
-- **Part I · v0.9.9** — `G3P1-English-v0.9.9.exe`
+- **Part I · v0.9.10** — `G3P1-English-v0.9.10.exe`
 - **Part II · v0.9.9** — `G3P2-English-v0.9.9.exe`
 
 ## From Salisbury to the stars
@@ -51,7 +51,7 @@ Run the English installer and choose **Install English patch**.
 
 **Already using an earlier patch?** Back up your saves and close the game and launcher. Run the new installer, choose **Update English patch…** and select your existing English game folder.
 
-If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. Save before using **F9**. Press it once at the command menu on your turn. In Part II, some objectives require normal play, and you won’t earn EXP or drops for enemies you skip.
+If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. Save before using **F9**. In Part I, tap it at the start of your turn before selecting a unit or moving. It only works in standard elimination battles with no unfinished events. In Part II, tap it at the command menu on your turn. Some objectives require normal play, and you won’t earn EXP or drops for enemies you skip.
 
 ## Part I performance and troubleshooting
 

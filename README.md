@@ -11,14 +11,14 @@ The **Releases** section offers a ZIP with both patches and two individual Windo
 
 | Game | Windows installer |
 | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.9.exe` |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.10.exe` |
 | Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.9.exe` |
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.9-II-0.9.9.zip`
+**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.9.zip`
 
-**Part II v0.9.9** reduces CPU use between frames and fixes a progression problem when using F9 in Core Hunter training. The game now plays the scripted ending of a supported battle, including dialogue and the transition to the next encounter. If an earlier patch left you stuck, load a save from before the skipped battle and play it again with this version.
+**Part I v0.9.10** separates seven pairs of overlapping chapters and restores the English subtitle for **Shadowless Tomb** in Crimson Crusade. F9 now checks for unfinished story events and special objectives before allowing a battle skip. The opening movie and CPU fixes are included.
 
-**Part I v0.9.9** is unchanged. It includes the opening movie fix and reduces CPU use between frames. If you already have this version of Part I, you only need the new Part II installer.
+**Part II v0.9.9** is unchanged. If you already have it, you only need the new Part I installer. If an older Part II patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with v0.9.9.
 
 Part II still reads four ISO files or four matching BIN/CUE pairs directly. It includes the fix for the `bgr/0028.bgr` installation error.
 
@@ -76,7 +76,8 @@ Use these keys while the game window is active. You can also find them in the la
 | Key | Game | What it does |
 | --- | --- | --- |
 | **F12** | Both | Take a screenshot. Choose **More → Open screenshots** in the launcher to find the PNG and its matching JSON report. |
-| **F9** | Both | Save first, then press once at the command menu on your turn. In Part II, unsupported objectives require normal play. Skipped kills give no kill EXP or drops. |
+| **F9** | Part I | Save first. Tap once at the start of your turn, before selecting a unit or moving. Only standard elimination battles qualify. If nothing happens, continue playing through any events or special objectives. |
+| **F9** | Part II | Save first. Tap once at the command menu on your turn. Some objectives require normal play. Skipped kills give no kill EXP or drops. |
 | **Esc** | Both | Skip a supported scene or video. If the game is waiting for a choice, select an answer to continue. |
 | **F8** | Part II | Open the extra message reader. You can also choose **Extra messages** in the launcher. |
 
