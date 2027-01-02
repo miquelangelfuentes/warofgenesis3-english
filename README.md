@@ -5,26 +5,29 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 **Neither game requires changing the Windows system locale or installing Locale Emulator.** Both English launchers handle Korean text automatically, without affecting other applications.
 
-## Choose a download
+## Downloads · v0.9.10 for both games
 
-The **Releases** section offers a ZIP with both patches and two individual Windows installers. Choose the ZIP or the EXE for the game you own.
+In **Releases**, choose the combined ZIP or the installer for the part you own.
 
 | Game | Windows installer |
 | --- | --- |
 | Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.10.exe` |
-| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.9.exe` |
+| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.10.exe` |
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.9.zip`
+**Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
 
-**Part I v0.9.10** separates seven pairs of overlapping chapters and restores the English subtitle for **Shadowless Tomb** in Crimson Crusade. F9 now checks for unfinished story events and special objectives before allowing a battle skip. The opening movie and CPU fixes are included.
+Extract the ZIP and open `START HERE.txt`. It includes both patches, a setup guide, installer checksums, licence files and a screenshot collage. The original games and Korean updates are separate. The public [checksum list](SHA256SUMS.txt) covers all three downloads. You can also use the separate `.zip.sha256` file.
 
-**Part II v0.9.9** is unchanged. If you already have it, you only need the new Part I installer. If an older Part II patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with v0.9.9.
+**Already have Part I v0.9.10?** Download the new installer even if the filename matches. This revision adds visible display and volume controls and fixes a window that could collapse after minimizing. Its SHA-256 starts with `d0341f73c644`. The previous release started with `c87096593700`.
 
-Part II still reads four ISO files or four matching BIN/CUE pairs directly. It includes the fix for the `bgr/0028.bgr` installation error.
+## What changed
 
-The default **Lower CPU use** setting lets the game rest briefly between frames. On one PC, the player reported smoother audio and quieter fans during training. If you notice timing problems, choose **More → Performance → All processors** and restart the game. Existing custom settings are preserved.
+Both launchers put **Play**, **Save recovery**, **Display mode**, **Game volume**, screenshots, chapter selection and music tools on the main screen. Both games now restore correctly from the taskbar in our Windows playtest.
 
-If you downloaded the ZIP, extract it and open `START HERE.txt`. It includes both installers, the setup guide, licence files, [installer checksums](SHA256SUMS.txt) and a screenshot collage. The original games and Korean updates are separate.
+- **Part I** keeps the chapter menu corrections, the **Shadowless Tomb** subtitle, opening movie improvements and F9 safeguards for story events.
+- **Part II** shortens the wait before the Party menu accepts clicks. Choose **Normal**, **Fast** or **Instant** under **Dialogue speed**. Faster text leaves voice playback at its original speed. Instant reveals one page at a time and respects scripted pauses.
+
+Part II includes the earlier `bgr/0028.bgr` installer fix. If a much older patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with this version.
 
 ## Screenshots
 
@@ -47,7 +50,7 @@ For **Part II**, put either four ISO files or four matching BIN/CUE pairs in the
 2. Run the matching English installer from outside the game folder. Choose the folder you prepared and a separate writable destination. If prompted, select the Korean update.
 3. Choose **Install English patch**. Keep the original files for future repairs.
 
-**Music installs automatically** when the disc images include audio. For Part I, use BIN/CUE sets with audio tracks. Part II installs music from either supported disc format. To check or restore music in either game, choose **More → Check game files and music** or **More → Set up music…**.
+**Music installs automatically** when the disc images include audio. For Part I, use BIN/CUE sets with audio tracks. Part II installs music from either supported disc format. To check or restore music in either game, choose **Check files and music** or **Set up music**.
 
 <details>
 <summary>Check the Korean update downloads (SHA-256)</summary>
@@ -69,29 +72,52 @@ The links above point to third-party Internet Archive copies. These hashes ident
 
 If an older Part II installation needs the original artwork, put `G3P2_DISC00.iso` or the Disc 00 BIN/CUE pair beside the installer and retry.
 
+After updating Part I, keep the new English installer and use it to open the game folder and press **Play**. For Part II, open `G3P2Portable.exe` in the updated game folder.
+
+## Display and sound
+
+Choose your settings before pressing **Play**. Each game remembers its own choices. The first launch uses the original window and keeps your current volume.
+
+| Display mode | Picture size |
+| --- | --- |
+| Windowed 100% | 640 × 480 |
+| Windowed 150% | 960 × 720 |
+| Windowed 200% | 1280 × 960 |
+| Borderless fullscreen | Largest centered 4:3 picture that fits the monitor |
+
+Large windows shrink to fit the available desktop. Black bars on a widescreen monitor preserve the original proportions. Keep the whole window on screen for a complete F12 capture.
+
+**Game volume** sets the Windows audio level for that game on the next launch. Choose **Keep current** or a level from 0% to 100% in 5% steps. The setting leaves Windows master volume and other apps alone. The game’s own sliders and Windows mute still apply.
+
 ## Keyboard shortcuts
 
-Use these keys while the game window is active. You can also find them in the launcher under **More → Game shortcuts**.
+Use these keys while the game window is active. You can also find them in the launcher under **Game shortcuts**.
 
 | Key | Game | What it does |
 | --- | --- | --- |
-| **F12** | Both | Take a screenshot. Choose **More → Open screenshots** in the launcher to find the PNG and its matching JSON report. |
+| **F11** | Both | Cycle through 100%, 150%, 200% and borderless fullscreen. |
+| **Alt + Enter** | Both | Toggle fullscreen and the last window size used this session. |
+| **F12** | Both | Take a screenshot. Choose **Open screenshots** in the launcher to find the PNG and its matching JSON report. |
 | **F9** | Part I | Save first. Tap once at the start of your turn, before selecting a unit or moving. Only standard elimination battles qualify. If nothing happens, continue playing through any events or special objectives. |
 | **F9** | Part II | Save first. Tap once at the command menu on your turn. Some objectives require normal play. Skipped kills give no kill EXP or drops. |
 | **Esc** | Both | Skip a supported scene or video. If the game is waiting for a choice, select an answer to continue. |
-| **F8** | Part II | Open the extra message reader. You can also choose **Extra messages** in the launcher. |
+| **F8** | Part II | Open the extra message reader. |
 
-If **F9** is unavailable in an older Part I installation, look for **More → Enable F9 battle assist…**.
+If **F9** is unavailable in an older Part I installation, look for **Enable F9 battle assist…**.
 
 ### Chapter selection and saves
 
-To revisit a scene, choose **More → Show all chapters for the next game** before pressing **Play**. The chapter menu stays unlocked for that launch only. Your saved progress stays intact.
+To revisit a scene, choose **Show all chapters for the next game** before pressing **Play**. The chapter menu stays unlocked for that launch only. Your saved progress stays intact.
 
-### Part I performance and troubleshooting
+### Performance and troubleshooting
 
-Part I now lets Windows schedule the game across available processors. When the game checks the clock twice in the same millisecond while waiting for a frame, the launcher gives the CPU a brief rest. The game still sets its own frame deadlines.
+**Part II** defaults to **Lower CPU use**. If timing or audio problems occur, select **All processors** under **Performance** and restart the game. Existing custom settings are preserved.
 
-On one test PC, the opening played smoothly and the fans were quieter. Battles and normal gameplay also worked. The improvement may vary by PC. You no longer need the separate Part I opening test.
+In **Part I**, the title music paused once during testing. The music played normally on replay. If this happens again, please mention whether you let the opening finish or skipped it.
+
+Part I uses all available processors. When the game checks the clock twice in the same millisecond while waiting for a frame, the launcher gives the CPU a brief rest. The game still sets its own frame deadlines.
+
+On one test PC, the opening played smoothly and the fans were quieter. Battles and normal gameplay also worked. The improvement may vary by PC.
 
 If the new timing causes a problem, close the game, create an empty file named `LegacyTiming.txt` beside `G3Portable.exe` and relaunch. Delete that file to re-enable the brief waits. This switch leaves processor scheduling unchanged.
 
@@ -119,4 +145,3 @@ Report problems with the game, version, chapter, steps and an F12 screenshot. Re
 The project's original installer, launcher and patch code uses [MIT-0](LICENSES/MIT-0.txt). Original documentation for the patches uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Game content, translated game text, screenshots, the collage and third-party components are outside these grants. See the [licence notice](LICENSE.md) for details and an attribution example.
-

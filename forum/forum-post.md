@@ -10,20 +10,23 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Both patches in one ZIP** — `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.9.zip`
+Both games are now on **v0.9.10**. Extract the ZIP and open `START HERE.txt`, or pick the installer for your game.
 
-**Part I v0.9.10** separates seven pairs of overlapping chapters and restores the English subtitle for **Shadowless Tomb** in Crimson Crusade. F9 now checks for unfinished story events and special objectives before allowing a battle skip. The opening movie and CPU fixes are included.
+- **Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
+- **Part I** · `G3P1-English-v0.9.10.exe`
+- **Part II** · `G3P2-English-v0.9.10.exe`
 
-**Part II v0.9.9** is unchanged. If you already have it, you only need the new Part I installer. If an older Part II patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with v0.9.9.
+**If you already downloaded Part I v0.9.10, please grab it again.** The corrected installer has the same name and version. Its SHA-256 begins with `d0341f73c644`. You’ll see the new display and volume controls on the launcher’s main screen.
 
-Part II still reads four ISO files or four matching BIN/CUE pairs directly. It includes the fix for the `bgr/0028.bgr` installation error.
+## What’s new
 
-The default **Lower CPU use** setting lets the game rest briefly between frames. On one PC, the player reported smoother audio and quieter fans during training. If you notice timing problems, choose **More → Performance → All processors** and restart the game. Existing custom settings are preserved.
+On a modern monitor the original 640 × 480 window can feel tiny. Press **F11** to try 150%, 200% and borderless fullscreen. **Alt + Enter** switches between fullscreen and your last window size. Both games keep the original 4:3 picture and remember your choice. This build also fixes a problem that could leave the window stuck after minimizing it.
 
-Extract the combined ZIP and open `START HERE.txt`, or choose the individual installer for the game you own.
+Set **Game volume** before pressing **Play**. Each game has its own level, from 0% to 100%. **Keep current** leaves it alone. You can also open your screenshots, check game files, set up music and recover saves directly from the launcher.
 
-- **Part I · v0.9.10** — `G3P1-English-v0.9.10.exe`
-- **Part II · v0.9.9** — `G3P2-English-v0.9.9.exe`
+In **Part II**, the Party menu should respond much sooner. If the speech bubbles feel slow, try **Fast** or **Instant** under **Dialogue speed**. You still click through the pages yourself, and the voices play at their original speed. The earlier graphics installation fix is included. If an old patch left you stuck in Core Hunter training, try a save from before the skipped battle.
+
+**Part I** keeps the chapter menu corrections, the **Shadowless Tomb** subtitle and the safeguards against skipping scripted objectives with F9.
 
 ## From Salisbury to the stars
 
@@ -47,17 +50,21 @@ In Korea, [GameMeca reported sales of about 110,000 copies](https://www.gamemeca
 
 For **Part II**, put either four ISO files or four matching BIN/CUE pairs in the same folder as `G3P21005.exe`. For example, Disc 00 needs both `G3P2_DISC00.BIN` and `G3P2_DISC00.CUE`. Repeat for 01, 02 and 03. Each CUE must describe one `MODE2/2352` track starting at `00:00:00`. If both formats are present for a disc, the installer uses its ISO.
 
-Run the English installer and choose **Install English patch**.
+Run the matching English installer from outside your game folder and choose **Install English patch**.
 
-**Already using an earlier patch?** Back up your saves and close the game and launcher. Run the new installer, choose **Update English patch…** and select your existing English game folder.
+**Already using an earlier patch?** Back up your saves and close the game and launcher. Run the new installer, choose **Update English patch…** and select your existing English game folder. Keep using the new installer to launch Part I. For Part II, open `G3P2Portable.exe` in the updated folder.
 
 If you want to revisit a scene, choose **Show all chapters for the next game**. **Esc** skips supported scenes. Save before using **F9**. In Part I, tap it at the start of your turn before selecting a unit or moving. It only works in standard elimination battles with no unfinished events. In Part II, tap it at the command menu on your turn. Some objectives require normal play, and you won’t earn EXP or drops for enemies you skip.
 
-## Part I performance and troubleshooting
+## Performance and troubleshooting
+
+In Part II, try **Performance → All processors** and restart the game if the default **Lower CPU use** setting affects timing or audio.
+
+In Part I, we heard a pause in the title music once. It played normally on replay. If you hear it too, please mention whether you skipped the opening.
 
 Part I now lets Windows schedule the game across available processors. When the game checks the clock twice in the same millisecond while waiting for a frame, the launcher gives the CPU a brief rest. The game still sets its own frame deadlines.
 
-On one test PC, the opening played smoothly and the fans were quieter. Battles and normal gameplay also worked. The improvement may vary by PC. You no longer need the separate Part I opening test.
+On one test PC, the opening played smoothly and the fans were quieter. Battles and normal gameplay also worked. The improvement may vary by PC.
 
 If the new timing causes a problem, close the game, create an empty file named `LegacyTiming.txt` beside `G3Portable.exe` and relaunch. Delete that file to re-enable the brief waits. This switch leaves processor scheduling unchanged.
 
@@ -74,6 +81,6 @@ Kimimi reported several bugs in the original games. Here’s what we’ve tried 
 
 These are unofficial, AI-assisted translations. Full campaign testing is incomplete. Some graphics and labels may still be in Korean.
 
-Press **F12** to take a screenshot, then report the issue with the screenshot, game version, chapter and what happened. Please mark story spoilers.
+Keep the game window fully on screen and press **F12** to take a screenshot, then report the issue with the screenshot, game version, chapter and what happened. Please mark story spoilers.
 
 Thanks for helping test both games!
