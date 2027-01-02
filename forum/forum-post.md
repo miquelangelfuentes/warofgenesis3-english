@@ -10,21 +10,21 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-**Part I is now at v0.9.12**. Part II stays at v0.9.10. You can grab either game’s patch on its own or get both together.
+**Both patches are now at v0.9.13.** You can download either game’s patch on its own or get both together.
 
-- **Part I** · `G3P1-English-v0.9.12.zip` or `G3P1-English-v0.9.12.exe`
-- **Part II** · `G3P2-English-v0.9.10.zip` or `G3P2-English-v0.9.10.exe`
-- **Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.12-II-0.9.10.zip`
+- **Part I** · `G3P1-English-v0.9.13.zip` or `G3P1-English-v0.9.13.exe`
+- **Part II** · `G3P2-English-v0.9.13.zip` or `G3P2-English-v0.9.13.exe`
+- **Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.13-II-0.9.13.zip`
 
 For the setup guide, extract the ZIP and open `START HERE.txt`. If you only need the installer, the standalone EXE is identical to the one in the ZIP.
 
-If you have Part II v0.9.10 already, just download Part I.
+## What’s new in v0.9.13
 
-## What’s new in Part I v0.9.12
+Thanks to the player who spotted that the mouse felt fine in menus but the highlighted square lagged behind on the battle map. It was especially noticeable in borderless fullscreen.
 
-If you saw a stray “K” next to your play time, that’s fixed. I shortened eight chapter names in **Save**, **Load** and **Quick Load**. Look for **Storm Isle Battle**.
+I’ve updated both games so the square follows the mouse more closely. We tested Naval Battle in Part I and Core Hunter 1 in Part II. In both windowed and borderless fullscreen play, the square moved smoothly and clicks selected the intended tile on our test PC. The CPU optimisations are still active.
 
-The chapter menu also follows your progress again. You may see fewer chapters after updating. Your saves are still there. To revisit any of the 57 chapters, tick **Show all chapters for the next game** before pressing **Play**. It switches off when you exit.
+There’s no setting to change. If you play both games, run each installer and choose **Update English patch…** for its own game folder.
 
 ## Playing on Windows
 

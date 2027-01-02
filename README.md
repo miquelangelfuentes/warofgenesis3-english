@@ -5,27 +5,26 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 **Neither game requires changing the Windows system locale or installing Locale Emulator.** Both English launchers handle Korean text automatically, without affecting other applications.
 
-## Downloads · Part I v0.9.12 and Part II v0.9.10
+## Downloads · Parts I & II v0.9.13
 
 In **Releases**, choose a ZIP for the setup guide or download just the Windows installer.
 
 | Game | ZIP with setup guide | Installer only |
 | --- | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.12.zip` | `G3P1-English-v0.9.12.exe` |
-| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.10.zip` | `G3P2-English-v0.9.10.exe` |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.13.zip` | `G3P1-English-v0.9.13.exe` |
+| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.13.zip` | `G3P2-English-v0.9.13.exe` |
 
-**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.12-II-0.9.10.zip`
+**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.13-II-0.9.13.zip`
 
 Extract your ZIP and open `START HERE.txt`. Each ZIP includes the same installer you can download separately, plus setup instructions, checksums, licences and a screenshot collage. The combined ZIP includes both installers. You supply the original games and Korean updates.
 
-The [checksum list](SHA256SUMS.txt) covers both installers and all three ZIPs. If you already have Part II v0.9.10, you only need the new Part I download.
+The [checksum list](SHA256SUMS.txt) covers both installers and all three ZIPs.
 
-## What changed in Part I v0.9.12
+## Battle cursor update in v0.9.13
 
-- Eight chapter names now fit the **Save**, **Load** and **Quick Load** menus. For example, **Storm Isle Battle** now leaves the play time clear.
-- Chapter selection follows your progress again. If you see fewer chapters after updating, your saves are still intact. To browse all 57 chapters, select **Show all chapters for the next game** before pressing **Play**. The option lasts for one session.
+In both games, the highlighted square now follows the mouse more closely as you move across the battle map. The lag was most noticeable in borderless fullscreen. The fix is on by default and keeps the existing CPU optimisations. Movement range, targeting rules and battle speed are unchanged.
 
-If you already play in English, run the new installer and choose **Update English patch…** to apply the menu fixes.
+If you play both games, update each one separately. Close the game and launcher, back up your saves and choose **Update English patch…** in the matching installer.
 
 Part I keeps the chapter menu corrections, the **Shadowless Tomb** subtitle and F9 safeguards for scripted events. Part II retains the Party menu fix and the earlier `bgr/0028.bgr` installer fix. If a much older patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with this version.
 
