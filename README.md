@@ -5,25 +5,27 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 **Neither game requires changing the Windows system locale or installing Locale Emulator.** Both English launchers handle Korean text automatically, without affecting other applications.
 
-## Downloads · Part I v0.9.11 and Part II v0.9.10
+## Downloads · Part I v0.9.12 and Part II v0.9.10
 
 In **Releases**, choose a ZIP for the setup guide or download just the Windows installer.
 
 | Game | ZIP with setup guide | Installer only |
 | --- | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.11.zip` | `G3P1-English-v0.9.11.exe` |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.12.zip` | `G3P1-English-v0.9.12.exe` |
 | Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.10.zip` | `G3P2-English-v0.9.10.exe` |
 
-**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.11-II-0.9.10.zip`
+**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.12-II-0.9.10.zip`
 
 Extract your ZIP and open `START HERE.txt`. Each ZIP includes the same installer you can download separately, plus setup instructions, checksums, licences and a screenshot collage. The combined ZIP includes both installers. You supply the original games and Korean updates.
 
 The [checksum list](SHA256SUMS.txt) covers both installers and all three ZIPs. If you already have Part II v0.9.10, you only need the new Part I download.
 
-## What changed in Part I v0.9.11
+## What changed in Part I v0.9.12
 
-- Both games now offer **Dialogue speed** in the launcher. Choose **Normal** for the original pace, **Fast** for quicker text, or **Instant** to reveal the current page. Voices play at their original speed. You still click to advance and scripted pauses still apply.
-- In Part I, **F11** and **Alt + Enter** now resize the opening movie without cropping it. The movie keeps its wider proportions. The title menu returns to 4:3.
+- Eight chapter names now fit the **Save**, **Load** and **Quick Load** menus. For example, **Storm Isle Battle** now leaves the play time clear.
+- Chapter selection follows your progress again. If you see fewer chapters after updating, your saves are still intact. To browse all 57 chapters, select **Show all chapters for the next game** before pressing **Play**. The option lasts for one session.
+
+If you already play in English, run the new installer and choose **Update English patch…** to apply the menu fixes.
 
 Part I keeps the chapter menu corrections, the **Shadowless Tomb** subtitle and F9 safeguards for scripted events. Part II retains the Party menu fix and the earlier `bgr/0028.bgr` installer fix. If a much older patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with this version.
 
@@ -86,6 +88,10 @@ Choose your settings before pressing **Play**. Each game remembers its own choic
 Large windows shrink to fit the available desktop. Black bars on a widescreen monitor preserve the original proportions. Keep the whole window on screen for a complete F12 capture.
 
 **Game volume** sets the Windows audio level for that game on the next launch. Choose **Keep current** or a level from 0% to 100% in 5% steps. The setting leaves Windows master volume and other apps alone. The game’s own sliders and Windows mute still apply.
+
+Choose **Normal**, **Fast** or **Instant** under **Dialogue speed**. Voices keep their original pace. Instant reveals the current page up to the next scripted pause. You still click to advance.
+
+**F11** and **Alt + Enter** resize the opening movie without cropping it. The movie keeps its wider proportions and the title menu returns to 4:3.
 
 ## Keyboard shortcuts
 
