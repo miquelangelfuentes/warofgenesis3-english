@@ -10,23 +10,25 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-Both patches are now at **v0.9.10**. You can grab either game’s patch on its own or get both together.
+**Part I is now at v0.9.11**. Part II stays at v0.9.10. You can grab either game’s patch on its own or get both together.
 
-- **Part I** · `G3P1-English-v0.9.10.zip` or `G3P1-English-v0.9.10.exe`
+- **Part I** · `G3P1-English-v0.9.11.zip` or `G3P1-English-v0.9.11.exe`
 - **Part II** · `G3P2-English-v0.9.10.zip` or `G3P2-English-v0.9.10.exe`
-- **Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
+- **Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.11-II-0.9.10.zip`
 
 For the setup guide, extract the ZIP and open `START HERE.txt`. If you only need the installer, the standalone EXE is identical to the one in the ZIP.
 
-**If you already downloaded Part I v0.9.10, please grab it again.** The corrected installer has the same name and version. Its SHA-256 begins with `d0341f73c644`. You’ll see the new display and volume controls on the launcher’s main screen.
+If you have Part II v0.9.10 already, just download Part I.
 
 ## What’s new
 
-On a modern monitor the original 640 × 480 window can feel tiny. Press **F11** to try 150%, 200% and borderless fullscreen. **Alt + Enter** switches between fullscreen and your last window size. Both games keep the original 4:3 picture and remember your choice. This build also fixes a problem that could leave the window stuck after minimizing it.
+Part I now has the same **Dialogue speed** setting as Part II. If you read faster than the text appears, try **Fast** or **Instant**. Instant shows the current page up to the next scripted pause. You still click to advance and the voices keep their original pace. Choose **Normal** for the original speed.
+
+You can also resize Part I during the opening movie without cutting off the picture. **F11** cycles through 100%, 150%, 200% and borderless fullscreen. **Alt + Enter** switches between fullscreen and your last window size. The movie is wider than the title screen, so the black margins change when the menu appears.
 
 Set **Game volume** before pressing **Play**. Each game has its own level, from 0% to 100%. **Keep current** leaves it alone. You can also open your screenshots, check game files, set up music and recover saves directly from the launcher.
 
-In **Part II**, the Party menu should respond much sooner. If the speech bubbles feel slow, try **Fast** or **Instant** under **Dialogue speed**. You still click through the pages yourself, and the voices play at their original speed. The earlier graphics installation fix is included. If an old patch left you stuck in Core Hunter training, try a save from before the skipped battle.
+In **Part II**, the Party menu should respond much sooner. The earlier graphics installation fix is included. If an old patch left you stuck in Core Hunter training, try a save from before the skipped battle.
 
 **Part I** keeps the chapter menu corrections, the **Shadowless Tomb** subtitle and the safeguards against skipping scripted objectives with F9.
 

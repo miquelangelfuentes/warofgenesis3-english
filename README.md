@@ -5,31 +5,27 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 **Neither game requires changing the Windows system locale or installing Locale Emulator.** Both English launchers handle Korean text automatically, without affecting other applications.
 
-## Downloads · v0.9.10 for both games
+## Downloads · Part I v0.9.11 and Part II v0.9.10
 
 In **Releases**, choose a ZIP for the setup guide or download just the Windows installer.
 
 | Game | ZIP with setup guide | Installer only |
 | --- | --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.10.zip` | `G3P1-English-v0.9.10.exe` |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.11.zip` | `G3P1-English-v0.9.11.exe` |
 | Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.10.zip` | `G3P2-English-v0.9.10.exe` |
 
-**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
+**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.11-II-0.9.10.zip`
 
 Extract your ZIP and open `START HERE.txt`. Each ZIP includes the same installer you can download separately, plus setup instructions, checksums, licences and a screenshot collage. The combined ZIP includes both installers. You supply the original games and Korean updates.
 
-The release notes list SHA-256 checksums for the two individual ZIPs. The [checksum list](SHA256SUMS.txt) covers both EXEs and the combined ZIP.
+The [checksum list](SHA256SUMS.txt) covers both installers and all three ZIPs. If you already have Part II v0.9.10, you only need the new Part I download.
 
-**Already have Part I v0.9.10?** Download the new installer even if the filename matches. This revision adds visible display and volume controls and fixes a window that could collapse after minimizing. Its SHA-256 starts with `d0341f73c644`. The previous release started with `c87096593700`.
+## What changed in Part I v0.9.11
 
-## What changed
+- Both games now offer **Dialogue speed** in the launcher. Choose **Normal** for the original pace, **Fast** for quicker text, or **Instant** to reveal the current page. Voices play at their original speed. You still click to advance and scripted pauses still apply.
+- In Part I, **F11** and **Alt + Enter** now resize the opening movie without cropping it. The movie keeps its wider proportions. The title menu returns to 4:3.
 
-Both launchers put **Play**, **Save recovery**, **Display mode**, **Game volume**, screenshots, chapter selection and music tools on the main screen. Both games now restore correctly from the taskbar in our Windows playtest.
-
-- **Part I** keeps the chapter menu corrections, the **Shadowless Tomb** subtitle, opening movie improvements and F9 safeguards for story events.
-- **Part II** shortens the wait before the Party menu accepts clicks. Choose **Normal**, **Fast** or **Instant** under **Dialogue speed**. Faster text leaves voice playback at its original speed. Instant reveals one page at a time and respects scripted pauses.
-
-Part II includes the earlier `bgr/0028.bgr` installer fix. If a much older patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with this version.
+Part I keeps the chapter menu corrections, the **Shadowless Tomb** subtitle and F9 safeguards for scripted events. Part II retains the Party menu fix and the earlier `bgr/0028.bgr` installer fix. If a much older patch left you stuck in Core Hunter training, load a save from before the skipped battle and replay it with this version.
 
 ## Screenshots
 
@@ -76,7 +72,7 @@ If an older Part II installation needs the original artwork, put `G3P2_DISC00.is
 
 After updating Part I, keep the new English installer and use it to open the game folder and press **Play**. For Part II, open `G3P2Portable.exe` in the updated game folder.
 
-## Display and sound
+## Display, sound and dialogue
 
 Choose your settings before pressing **Play**. Each game remembers its own choices. The first launch uses the original window and keeps your current volume.
 
