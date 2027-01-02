@@ -7,16 +7,18 @@ Two Korean PC games, two Windows installers. Each patch keeps the original audio
 
 ## Downloads · v0.9.10 for both games
 
-In **Releases**, choose the combined ZIP or the installer for the part you own.
+In **Releases**, choose a ZIP for the setup guide or download just the Windows installer.
 
-| Game | Windows installer |
-| --- | --- |
-| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.10.exe` |
-| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.10.exe` |
+| Game | ZIP with setup guide | Installer only |
+| --- | --- | --- |
+| Part I · Shivan Scimitar, Crimson Crusade & Apocalypse | `G3P1-English-v0.9.10.zip` | `G3P1-English-v0.9.10.exe` |
+| Part II · Sword of the Soul & The Möbius Universe | `G3P2-English-v0.9.10.zip` | `G3P2-English-v0.9.10.exe` |
 
-**Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
+**Both patches in one ZIP** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
 
-Extract the ZIP and open `START HERE.txt`. It includes both patches, a setup guide, installer checksums, licence files and a screenshot collage. The original games and Korean updates are separate. The public [checksum list](SHA256SUMS.txt) covers all three downloads. You can also use the separate `.zip.sha256` file.
+Extract your ZIP and open `START HERE.txt`. Each ZIP includes the same installer you can download separately, plus setup instructions, checksums, licences and a screenshot collage. The combined ZIP includes both installers. You supply the original games and Korean updates.
+
+The release notes list SHA-256 checksums for the two individual ZIPs. The [checksum list](SHA256SUMS.txt) covers both EXEs and the combined ZIP.
 
 **Already have Part I v0.9.10?** Download the new installer even if the filename matches. This revision adds visible display and volume controls and fixes a window that could collapse after minimizing. Its SHA-256 starts with `d0341f73c644`. The previous release started with `c87096593700`.
 

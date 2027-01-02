@@ -10,11 +10,13 @@ I’ve released English fan patches for both parts of Softmax’s Korean tactica
 
 You’ll need your own Korean PC copy of whichever game you want to play. Each patch installs independently. I’d start with Part I for the story.
 
-Both games are now on **v0.9.10**. Extract the ZIP and open `START HERE.txt`, or pick the installer for your game.
+Both patches are now at **v0.9.10**. You can grab either game’s patch on its own or get both together.
 
+- **Part I** · `G3P1-English-v0.9.10.zip` or `G3P1-English-v0.9.10.exe`
+- **Part II** · `G3P2-English-v0.9.10.zip` or `G3P2-English-v0.9.10.exe`
 - **Both patches** · `War-of-Genesis-III-English-Parts-I-0.9.10-II-0.9.10.zip`
-- **Part I** · `G3P1-English-v0.9.10.exe`
-- **Part II** · `G3P2-English-v0.9.10.exe`
+
+For the setup guide, extract the ZIP and open `START HERE.txt`. If you only need the installer, the standalone EXE is identical to the one in the ZIP.
 
 **If you already downloaded Part I v0.9.10, please grab it again.** The corrected installer has the same name and version. Its SHA-256 begins with `d0341f73c644`. You’ll see the new display and volume controls on the launcher’s main screen.
 
